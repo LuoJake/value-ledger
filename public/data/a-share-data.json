@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:58:14.763073+08:00",
+  "generatedAt": "2026-12-02T13:52:47.589666+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,15 +102,15 @@
         }
       ],
       "quote": {
-        "price": 1483.63,
-        "previousClose": 1465.5,
-        "changePct": 1.2371204367110256,
-        "marketCap": 1854658565691.6301,
-        "floatMarketCap": 1854658565691.6301,
-        "peTtm": 21.58,
-        "pb": 6.84,
-        "turnoverRate": 0.3,
-        "retrievedAt": "2026-12-01T14:58:01.747100+08:00",
+        "price": 1490.52,
+        "previousClose": 1481.06,
+        "changePct": 0.6387317191741015,
+        "marketCap": 1863271627922.52,
+        "floatMarketCap": 1863271627922.52,
+        "peTtm": 21.68,
+        "pb": 6.87,
+        "turnoverRate": 0.25,
+        "retrievedAt": "2026-12-02T13:52:38.309785+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
@@ -317,15 +317,15 @@
         }
       ],
       "quote": {
-        "price": 71.99,
-        "previousClose": 72.2,
-        "changePct": -0.29085872576178895,
-        "marketCap": 279436960279.94995,
-        "floatMarketCap": 279430149018.08997,
-        "peTtm": 21.58,
-        "pb": 2.36,
-        "turnoverRate": 0.49,
-        "retrievedAt": "2026-12-01T14:58:07.883282+08:00",
+        "price": 74.23,
+        "previousClose": 71.98,
+        "changePct": 3.1258682967491014,
+        "marketCap": 288131762211.15,
+        "floatMarketCap": 288124739013.93,
+        "peTtm": 22.25,
+        "pb": 2.43,
+        "turnoverRate": 0.84,
+        "retrievedAt": "2026-12-02T13:52:40.519925+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
@@ -532,20 +532,48 @@
         }
       ],
       "quote": {
-        "price": 92.8,
-        "previousClose": 92.58,
-        "changePct": 0.23763231799525109,
-        "marketCap": 708099355686.4,
-        "floatMarketCap": 639124070995.2,
-        "peTtm": 12.83,
-        "pb": 3.23,
-        "turnoverRate": 0.43,
-        "retrievedAt": "2026-12-01T14:58:06.678413+08:00",
+        "price": 91.96,
+        "previousClose": 92.5,
+        "changePct": -0.5837837837837867,
+        "marketCap": 701689835656.48,
+        "floatMarketCap": 633338896214.64,
+        "peTtm": 12.71,
+        "pb": 3.2,
+        "turnoverRate": 0.29,
+        "retrievedAt": "2026-12-02T13:52:40.363875+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-02",
+          "title": "北京市嘉源律师事务所关于美的集团股份有限公司第九期股票期权激励计划行权价格调整的法律意见书",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700517.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "关于调整股权激励计划行权价格的公告",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700516.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "第五届董事会第二十一次会议决议公告",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700515.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "关于回购公司股份结果暨股份变动公告",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700514.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
         {
           "date": "2026-11-24",
           "title": "2026年中期A股利润分配实施公告",
@@ -600,34 +628,6 @@
           "title": "关于对下属控股子公司担保额度调整的公告",
           "type": "公司公告",
           "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645137.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-10-30",
-          "title": "关于向控股子公司提供永续债融资暨财务资助的公告",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645136.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-10-30",
-          "title": "关于召开2026年第二次临时股东会的通知",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645135.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-10-30",
-          "title": "第五届董事会第二十次会议决议公告",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645134.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-10-30",
-          "title": "2026年三季度报告",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645132.PDF",
           "source": "巨潮资讯（证监会指定披露平台）"
         }
       ],
@@ -747,15 +747,15 @@
         }
       ],
       "quote": {
-        "price": 42.3,
-        "previousClose": 41.99,
-        "changePct": 0.7382710169087758,
-        "marketCap": 1066799468922.2999,
-        "floatMarketCap": 872604349346.7,
-        "peTtm": 6.87,
+        "price": 42.08,
+        "previousClose": 42.34,
+        "changePct": -0.6140765233821566,
+        "marketCap": 1061251102890.08,
+        "floatMarketCap": 868065981572.32,
+        "peTtm": 6.83,
         "pb": 0.9,
-        "turnoverRate": 0.45,
-        "retrievedAt": "2026-12-01T14:58:07.764261+08:00",
+        "turnoverRate": 0.26,
+        "retrievedAt": "2026-12-02T13:52:42.802671+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
@@ -956,15 +956,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-01T14:58:13.218930+08:00",
+        "price": 55.67,
+        "previousClose": 56.2,
+        "changePct": -0.9430604982206381,
+        "marketCap": 1008052429861.65,
+        "floatMarketCap": 593445823170.61,
+        "peTtm": 7.82,
+        "pb": 0.97,
+        "turnoverRate": 0.32,
+        "retrievedAt": "2026-12-02T13:52:46.105781+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
       },
       "announcements": [
@@ -1163,18 +1165,27 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-01T14:58:13.631856+08:00",
+        "price": 39.94,
+        "previousClose": 40.12,
+        "changePct": -0.4486540378863424,
+        "marketCap": 223720145295.53998,
+        "floatMarketCap": 220184946060.53998,
+        "peTtm": 9.71,
+        "pb": 1.49,
+        "turnoverRate": 0.46,
+        "retrievedAt": "2026-12-02T13:52:44.551347+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-02",
+          "title": "关于股份回购进展情况的公告",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700207.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
         {
           "date": "2026-11-26",
           "title": "格力电器2026年第一次临时股东会法律意见书",
@@ -1250,13 +1261,6 @@
           "title": "关于股份回购进展情况的公告",
           "type": "公司公告",
           "url": "https://static.cninfo.com.cn/finalpage/2026-09-02/1225542476.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-08-27",
-          "title": "关于“质量回报双提升”行动方案的进展公告",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225515009.PDF",
           "source": "巨潮资讯（证监会指定披露平台）"
         }
       ],
@@ -1376,15 +1380,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-01T14:58:13.659662+08:00",
+        "price": 210.41,
+        "previousClose": 220.0,
+        "changePct": -4.359090909090913,
+        "marketCap": 973619606431.26,
+        "floatMarketCap": 896476440434.03,
+        "peTtm": 11.32,
+        "pb": 2.52,
+        "turnoverRate": 1.36,
+        "retrievedAt": "2026-12-02T13:52:46.534392+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
       },
       "announcements": [
@@ -1492,122 +1498,6 @@
     }
   ],
   "macro": {
-    "money": [
-      {
-        "REPORT_DATE": "2025-11-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8,
-        "CURRENCY_SAME": 4.9,
-        "FREE_CASH_SAME": 10.6
-      },
-      {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.5,
-        "CURRENCY_SAME": 3.8,
-        "FREE_CASH_SAME": 10.2
-      },
-      {
-        "REPORT_DATE": "2026-01-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 9,
-        "CURRENCY_SAME": 4.9,
-        "FREE_CASH_SAME": 2.7
-      },
-      {
-        "REPORT_DATE": "2026-02-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 9,
-        "CURRENCY_SAME": 5.9,
-        "FREE_CASH_SAME": 14.1
-      },
-      {
-        "REPORT_DATE": "2026-03-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.5,
-        "CURRENCY_SAME": 5.1,
-        "FREE_CASH_SAME": 12.5
-      },
-      {
-        "REPORT_DATE": "2026-04-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.6,
-        "CURRENCY_SAME": 5,
-        "FREE_CASH_SAME": 12.2
-      },
-      {
-        "REPORT_DATE": "2026-05-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.6,
-        "CURRENCY_SAME": 5.5,
-        "FREE_CASH_SAME": 11.9
-      },
-      {
-        "REPORT_DATE": "2026-06-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8,
-        "CURRENCY_SAME": 4,
-        "FREE_CASH_SAME": 11.8
-      },
-      {
-        "REPORT_DATE": "2026-07-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.7,
-        "CURRENCY_SAME": 4,
-        "FREE_CASH_SAME": 11.6
-      },
-      {
-        "REPORT_DATE": "2026-08-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.5,
-        "CURRENCY_SAME": 4.1,
-        "FREE_CASH_SAME": 11.2
-      },
-      {
-        "REPORT_DATE": "2026-09-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.2,
-        "CURRENCY_SAME": 3.2,
-        "FREE_CASH_SAME": 10.6
-      },
-      {
-        "REPORT_DATE": "2026-10-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.1,
-        "CURRENCY_SAME": 4.4,
-        "FREE_CASH_SAME": 10.7
-      }
-    ],
-    "gdp": [
-      {
-        "REPORT_DATE": "2024-12-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1348066.2,
-        "SUM_SAME": 5
-      },
-      {
-        "REPORT_DATE": "2025-03-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 318466.4,
-        "SUM_SAME": 5.4
-      },
-      {
-        "REPORT_DATE": "2025-06-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 659861.6,
-        "SUM_SAME": 5.3
-      },
-      {
-        "REPORT_DATE": "2025-09-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1013967.9,
-        "SUM_SAME": 5.2
-      },
-      {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1401879.2,
-        "SUM_SAME": 5
-      },
-      {
-        "REPORT_DATE": "2026-03-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 334192.9,
-        "SUM_SAME": 5
-      },
-      {
-        "REPORT_DATE": "2026-06-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 695704,
-        "SUM_SAME": 4.7
-      },
-      {
-        "REPORT_DATE": "2026-09-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1071071.2,
-        "SUM_SAME": 4.6
-      }
-    ],
     "pmi": [
       {
         "REPORT_DATE": "2025-12-01 00:00:00",
@@ -1730,6 +1620,122 @@
         "REPORT_DATE": "2026-10-01 00:00:00",
         "NATIONAL_SAME": 0.7,
         "NATIONAL_SEQUENTIAL": 0
+      }
+    ],
+    "money": [
+      {
+        "REPORT_DATE": "2025-11-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8,
+        "CURRENCY_SAME": 4.9,
+        "FREE_CASH_SAME": 10.6
+      },
+      {
+        "REPORT_DATE": "2025-12-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.5,
+        "CURRENCY_SAME": 3.8,
+        "FREE_CASH_SAME": 10.2
+      },
+      {
+        "REPORT_DATE": "2026-01-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 9,
+        "CURRENCY_SAME": 4.9,
+        "FREE_CASH_SAME": 2.7
+      },
+      {
+        "REPORT_DATE": "2026-02-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 9,
+        "CURRENCY_SAME": 5.9,
+        "FREE_CASH_SAME": 14.1
+      },
+      {
+        "REPORT_DATE": "2026-03-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.5,
+        "CURRENCY_SAME": 5.1,
+        "FREE_CASH_SAME": 12.5
+      },
+      {
+        "REPORT_DATE": "2026-04-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.6,
+        "CURRENCY_SAME": 5,
+        "FREE_CASH_SAME": 12.2
+      },
+      {
+        "REPORT_DATE": "2026-05-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.6,
+        "CURRENCY_SAME": 5.5,
+        "FREE_CASH_SAME": 11.9
+      },
+      {
+        "REPORT_DATE": "2026-06-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8,
+        "CURRENCY_SAME": 4,
+        "FREE_CASH_SAME": 11.8
+      },
+      {
+        "REPORT_DATE": "2026-07-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.7,
+        "CURRENCY_SAME": 4,
+        "FREE_CASH_SAME": 11.6
+      },
+      {
+        "REPORT_DATE": "2026-08-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.5,
+        "CURRENCY_SAME": 4.1,
+        "FREE_CASH_SAME": 11.2
+      },
+      {
+        "REPORT_DATE": "2026-09-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.2,
+        "CURRENCY_SAME": 3.2,
+        "FREE_CASH_SAME": 10.6
+      },
+      {
+        "REPORT_DATE": "2026-10-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.1,
+        "CURRENCY_SAME": 4.4,
+        "FREE_CASH_SAME": 10.7
+      }
+    ],
+    "gdp": [
+      {
+        "REPORT_DATE": "2024-12-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1348066.2,
+        "SUM_SAME": 5
+      },
+      {
+        "REPORT_DATE": "2025-03-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 318466.4,
+        "SUM_SAME": 5.4
+      },
+      {
+        "REPORT_DATE": "2025-06-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 659861.6,
+        "SUM_SAME": 5.3
+      },
+      {
+        "REPORT_DATE": "2025-09-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1013967.9,
+        "SUM_SAME": 5.2
+      },
+      {
+        "REPORT_DATE": "2025-12-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1401879.2,
+        "SUM_SAME": 5
+      },
+      {
+        "REPORT_DATE": "2026-03-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 334192.9,
+        "SUM_SAME": 5
+      },
+      {
+        "REPORT_DATE": "2026-06-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 695704,
+        "SUM_SAME": 4.7
+      },
+      {
+        "REPORT_DATE": "2026-09-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1071071.2,
+        "SUM_SAME": 4.6
       }
     ],
     "sources": [
