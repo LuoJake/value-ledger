@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:42:00.718575+08:00",
+  "generatedAt": "2026-12-04T14:51:36.410702+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,15 +102,15 @@
         }
       ],
       "quote": {
-        "price": 1485.0,
-        "previousClose": 1481.78,
-        "changePct": 0.21730621279811846,
-        "marketCap": 1856371177485.0,
-        "floatMarketCap": 1856371177485.0,
-        "peTtm": 21.6,
-        "pb": 6.84,
-        "turnoverRate": 0.24,
-        "retrievedAt": "2026-12-03T15:41:44.659840+08:00",
+        "price": 1514.34,
+        "previousClose": 1485.0,
+        "changePct": 1.975757575757564,
+        "marketCap": 1893048571658.3398,
+        "floatMarketCap": 1893048571658.3398,
+        "peTtm": 22.02,
+        "pb": 6.98,
+        "turnoverRate": 0.4,
+        "retrievedAt": "2026-12-04T14:51:21.150301+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
@@ -317,15 +317,15 @@
         }
       ],
       "quote": {
-        "price": 74.05,
-        "previousClose": 74.12,
-        "changePct": -0.09444144630330609,
-        "marketCap": 287433072770.25,
-        "floatMarketCap": 287426066603.55,
-        "peTtm": 22.2,
-        "pb": 2.43,
-        "turnoverRate": 0.44,
-        "retrievedAt": "2026-12-03T15:41:45.940447+08:00",
+        "price": 74.49,
+        "previousClose": 74.05,
+        "changePct": 0.594193112761654,
+        "marketCap": 289140980292.44995,
+        "floatMarketCap": 289133932495.58997,
+        "peTtm": 22.33,
+        "pb": 2.44,
+        "turnoverRate": 0.75,
+        "retrievedAt": "2026-12-04T14:51:23.814583+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
@@ -532,15 +532,15 @@
         }
       ],
       "quote": {
-        "price": 90.33,
-        "previousClose": 91.78,
-        "changePct": -1.5798648943124882,
-        "marketCap": 689252314646.04,
-        "floatMarketCap": 622112902295.22,
-        "peTtm": 12.49,
-        "pb": 3.15,
-        "turnoverRate": 0.43,
-        "retrievedAt": "2026-12-03T15:41:44.391956+08:00",
+        "price": 93.42,
+        "previousClose": 90.33,
+        "changePct": 3.420790435071419,
+        "marketCap": 712830191898.96,
+        "floatMarketCap": 643394080952.28,
+        "peTtm": 12.92,
+        "pb": 3.25,
+        "turnoverRate": 0.54,
+        "retrievedAt": "2026-12-04T14:51:25.949925+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
@@ -747,15 +747,15 @@
         }
       ],
       "quote": {
-        "price": 42.05,
-        "previousClose": 41.99,
-        "changePct": 0.142891164562986,
-        "marketCap": 1060494507522.0499,
-        "floatMarketCap": 867447113239.45,
-        "peTtm": 6.83,
+        "price": 42.17,
+        "previousClose": 42.05,
+        "changePct": 0.285374554102269,
+        "marketCap": 1063520888994.17,
+        "floatMarketCap": 869922586570.93,
+        "peTtm": 6.85,
         "pb": 0.9,
-        "turnoverRate": 0.3,
-        "retrievedAt": "2026-12-03T15:41:50.932034+08:00",
+        "turnoverRate": 0.52,
+        "retrievedAt": "2026-12-04T14:51:27.001379+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
@@ -956,20 +956,27 @@
         }
       ],
       "quote": {
-        "price": 55.52,
-        "previousClose": 55.56,
-        "changePct": -0.07199424046075986,
-        "marketCap": 1005336283562.4,
-        "floatMarketCap": 591846813408.16,
-        "peTtm": 7.8,
+        "price": 55.1,
+        "previousClose": 55.52,
+        "changePct": -0.7564841498559072,
+        "marketCap": 997731073924.5,
+        "floatMarketCap": 587369586073.3,
+        "peTtm": 7.74,
         "pb": 0.96,
-        "turnoverRate": 0.37,
-        "retrievedAt": "2026-12-03T15:41:49.442662+08:00",
+        "turnoverRate": 0.53,
+        "retrievedAt": "2026-12-04T14:51:29.856546+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-04",
+          "title": "中国平安H股公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-04/601318_20261204_J9NV.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-11-03",
           "title": "中国平安H股公告",
@@ -1045,13 +1052,6 @@
           "title": "中国平安H股公告",
           "type": "临时公告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-01/601318_20261001_S387.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-09-25",
-          "title": "中国平安H股公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-09-25/601318_20260925_DNT0.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -1165,17 +1165,15 @@
         }
       ],
       "quote": {
-        "price": 39.96,
-        "previousClose": 39.89,
-        "changePct": 0.17548257708699389,
-        "marketCap": 223832173410.36002,
-        "floatMarketCap": 220295203920.36002,
-        "peTtm": 9.72,
-        "pb": 1.49,
-        "turnoverRate": 0.55,
-        "retrievedAt": "2026-12-03T15:41:51.437504+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-04T14:51:33.783913+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
       },
       "announcements": [
@@ -1380,17 +1378,15 @@
         }
       ],
       "quote": {
-        "price": 211.65,
-        "previousClose": 212.8,
-        "changePct": -0.5404135338345939,
-        "marketCap": 979357396041.9,
-        "floatMarketCap": 901759605616.9501,
-        "peTtm": 11.38,
-        "pb": 2.53,
-        "turnoverRate": 0.89,
-        "retrievedAt": "2026-12-03T15:41:58.103190+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-04T14:51:35.085015+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
       },
       "announcements": [
