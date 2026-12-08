@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:07:19.127835+08:00",
+  "generatedAt": "2026-12-09T02:41:52.852820+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,15 +102,15 @@
         }
       ],
       "quote": {
-        "price": 1512.96,
+        "price": 1502.0,
         "previousClose": 1532.88,
-        "changePct": -1.2995146391106993,
-        "marketCap": 1891323459048.96,
-        "floatMarketCap": 1891323459048.96,
-        "peTtm": 22.0,
-        "pb": 6.97,
-        "turnoverRate": 0.19,
-        "retrievedAt": "2026-12-08T13:07:07.797701+08:00",
+        "changePct": -2.0145086373362653,
+        "marketCap": 1877622564702.0,
+        "floatMarketCap": 1877622564702.0,
+        "peTtm": 21.84,
+        "pb": 6.92,
+        "turnoverRate": 0.32,
+        "retrievedAt": "2026-12-09T02:41:43.241590+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
@@ -317,15 +317,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-08T13:07:08.816716+08:00",
+        "price": 76.59,
+        "previousClose": 76.84,
+        "changePct": -0.3253513794898466,
+        "marketCap": 297292357102.95,
+        "floatMarketCap": 297285110616.69,
+        "peTtm": 22.96,
+        "pb": 2.51,
+        "turnoverRate": 0.94,
+        "retrievedAt": "2026-12-09T02:41:45.818350+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
       },
       "announcements": [
@@ -530,15 +532,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-08T13:07:09.972615+08:00",
+        "price": 92.72,
+        "previousClose": 94.21,
+        "changePct": -1.5815730814138562,
+        "marketCap": 707488925207.36,
+        "floatMarketCap": 638573101968.48,
+        "peTtm": 12.82,
+        "pb": 3.23,
+        "turnoverRate": 0.42,
+        "retrievedAt": "2026-12-09T02:41:44.274455+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
       },
       "announcements": [
@@ -743,18 +747,27 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-08T13:07:11.368206+08:00",
+        "price": 42.27,
+        "previousClose": 42.44,
+        "changePct": -0.40056550424126813,
+        "marketCap": 1066042873554.27,
+        "floatMarketCap": 871985481013.8301,
+        "peTtm": 6.86,
+        "pb": 0.9,
+        "turnoverRate": 0.45,
+        "retrievedAt": "2026-12-09T02:41:47.214299+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-09",
+          "title": "招商银行股份有限公司关于对2021年无固定期限资本债券行使赎回选择权的公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-09/600036_20261209_K7TZ.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-12-08",
           "title": "招商银行股份有限公司关于无固定期限资本债券发行完毕的公告",
@@ -830,13 +843,6 @@
           "title": "招商银行内部审计章程(第六版)",
           "type": "临时公告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600036_20261031_ZKBE.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-24",
-          "title": "招商银行股份有限公司关于召开2026年第三季度业绩说明会的公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-24/600036_20261024_W596.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -956,7 +962,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-08T13:07:12.546591+08:00",
+        "retrievedAt": "2026-12-09T02:41:48.178774+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
@@ -1163,7 +1169,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-08T13:07:13.349731+08:00",
+        "retrievedAt": "2026-12-09T02:41:49.470417+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
@@ -1376,7 +1382,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-08T13:07:17.679479+08:00",
+        "retrievedAt": "2026-12-09T02:41:51.853632+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
