@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:57:18.313347+08:00",
+  "generatedAt": "2026-12-12T07:41:30.433013+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,20 +102,27 @@
         }
       ],
       "quote": {
-        "price": 1548.52,
+        "price": 1542.0,
         "previousClose": 1525.52,
-        "changePct": 1.507682626252027,
-        "marketCap": 1935776360780.52,
-        "floatMarketCap": 1935776360780.52,
-        "peTtm": 22.52,
-        "pb": 7.14,
-        "turnoverRate": 0.29,
-        "retrievedAt": "2026-12-11T13:57:01.890868+08:00",
+        "changePct": 1.0802873774188537,
+        "marketCap": 1927625828742.0,
+        "floatMarketCap": 1927625828742.0,
+        "peTtm": 22.43,
+        "pb": 8.06,
+        "turnoverRate": 0.4,
+        "retrievedAt": "2026-12-12T07:41:23.047420+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-12",
+          "title": "贵州茅台2026年中期权益分派实施公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-12/600519_20261212_MQD4.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-11-28",
           "title": "贵州茅台2026年中期利润分配方案公告",
@@ -191,13 +198,6 @@
           "title": "贵州茅台关于召开2026年半年度业绩说明会的公告",
           "type": "临时公告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-15/600519_20260815_KOW3.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-08-15",
-          "title": "贵州茅台关于贵州茅台集团财务有限公司的风险评估报告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-15/600519_20260815_OQV3.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -317,17 +317,15 @@
         }
       ],
       "quote": {
-        "price": 78.07,
-        "previousClose": 79.24,
-        "changePct": -1.4765270065623448,
-        "marketCap": 303037136950.35,
-        "floatMarketCap": 303029750435.37,
-        "peTtm": 23.41,
-        "pb": 2.56,
-        "turnoverRate": 0.94,
-        "retrievedAt": "2026-12-11T13:57:01.822340+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-12T07:41:23.909027+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
       },
       "announcements": [
@@ -538,12 +536,19 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-11T13:57:02.948951+08:00",
+        "retrievedAt": "2026-12-12T07:41:24.569130+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-12",
+          "title": "关于回购股份注销完成暨股份变动公告",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721056.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
         {
           "date": "2026-12-02",
           "title": "北京市嘉源律师事务所关于美的集团股份有限公司第九期股票期权激励计划行权价格调整的法律意见书",
@@ -619,13 +624,6 @@
           "title": "关于以集中竞价交易方式回购A股股份进展情况的公告",
           "type": "公司公告",
           "url": "https://static.cninfo.com.cn/finalpage/2026-11-04/1225655633.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-10-30",
-          "title": "关于对下属控股子公司担保额度调整的公告",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645137.PDF",
           "source": "巨潮资讯（证监会指定披露平台）"
         }
       ],
@@ -751,7 +749,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-11T13:57:05.801557+08:00",
+        "retrievedAt": "2026-12-12T07:41:26.247386+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
@@ -958,7 +956,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-11T13:57:06.949521+08:00",
+        "retrievedAt": "2026-12-12T07:41:27.165337+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
@@ -1165,7 +1163,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-11T13:57:11.317424+08:00",
+        "retrievedAt": "2026-12-12T07:41:28.653196+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
@@ -1378,12 +1376,19 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-11T13:57:15.316521+08:00",
+        "retrievedAt": "2026-12-12T07:41:29.595256+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-11",
+          "title": "关于控股股东无偿捐赠部分公司股份的公告",
+          "type": "公司公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722915.PDF",
+          "source": "巨潮资讯（证监会指定披露平台）"
+        },
         {
           "date": "2026-12-02",
           "title": "H股公告（截至2026年11月30日止股份发行人的证券变动月报表）",
@@ -1459,13 +1464,6 @@
           "title": "H股公告（翌日披露报表）",
           "type": "公司公告",
           "url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225676651.PDF",
-          "source": "巨潮资讯（证监会指定披露平台）"
-        },
-        {
-          "date": "2026-11-12",
-          "title": "H股公告（翌日披露报表）",
-          "type": "公司公告",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-11-12/1225669862.PDF",
           "source": "巨潮资讯（证监会指定披露平台）"
         }
       ],
