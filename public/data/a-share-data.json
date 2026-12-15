@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:24:20.696801+08:00",
+  "generatedAt": "2026-12-15T20:46:21.585282+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,17 +102,15 @@
         }
       ],
       "quote": {
-        "price": 1539.8,
-        "previousClose": 1542.0,
-        "changePct": -0.14267185473411104,
-        "marketCap": 1924875649219.8,
-        "floatMarketCap": 1924875649219.8,
-        "peTtm": 22.39,
-        "pb": 8.05,
-        "turnoverRate": 0.22,
-        "retrievedAt": "2026-12-14T22:24:07.893704+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-15T20:46:13.191467+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
       },
       "announcements": [
@@ -317,15 +315,15 @@
         }
       ],
       "quote": {
-        "price": 78.71,
-        "previousClose": 77.61,
-        "changePct": 1.4173431258858393,
-        "marketCap": 305521366073.55,
-        "floatMarketCap": 305513919005.61,
-        "peTtm": 23.6,
-        "pb": 2.58,
-        "turnoverRate": 0.75,
-        "retrievedAt": "2026-12-14T22:24:08.569873+08:00",
+        "price": 77.91,
+        "previousClose": 78.71,
+        "changePct": -1.0163892770931215,
+        "marketCap": 302416079669.55,
+        "floatMarketCap": 302408708292.81,
+        "peTtm": 23.36,
+        "pb": 2.55,
+        "turnoverRate": 0.57,
+        "retrievedAt": "2026-12-15T20:46:10.260640+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
@@ -532,15 +530,15 @@
         }
       ],
       "quote": {
-        "price": 93.81,
-        "previousClose": 93.31,
-        "changePct": 0.5358482477762383,
-        "marketCap": 701897565566.1,
-        "floatMarketCap": 632171580039.36,
-        "peTtm": 12.72,
-        "pb": 3.2,
-        "turnoverRate": 0.33,
-        "retrievedAt": "2026-12-14T22:24:07.667051+08:00",
+        "price": 94.68,
+        "previousClose": 93.81,
+        "changePct": 0.9274064598656873,
+        "marketCap": 708407008930.8,
+        "floatMarketCap": 638034380110.0801,
+        "peTtm": 12.84,
+        "pb": 3.23,
+        "turnoverRate": 0.47,
+        "retrievedAt": "2026-12-15T20:46:10.883048+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
@@ -747,15 +745,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-14T22:24:13.884121+08:00",
+        "price": 42.3,
+        "previousClose": 42.85,
+        "changePct": -1.2835472578763274,
+        "marketCap": 1066799468922.2999,
+        "floatMarketCap": 872604349346.7,
+        "peTtm": 6.87,
+        "pb": 0.9,
+        "turnoverRate": 0.34,
+        "retrievedAt": "2026-12-15T20:46:19.459413+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
       },
       "announcements": [
@@ -852,213 +852,6 @@
       "financialSource": {
         "name": "东方财富结构化财务数据",
         "url": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=ALL&filter=%28SECUCODE%3D%22600036.SH%22%29%28REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22%29&pageNumber=1&pageSize=8&sortTypes=-1&sortColumns=REPORT_DATE",
-        "role": "计算辅助；最终以交易所/巨潮公告原文为准"
-      }
-    },
-    {
-      "code": "601318",
-      "exchange": "SH",
-      "name": "中国平安",
-      "orgId": "gssh0601318",
-      "type": "financial",
-      "symbol": "601318.SH",
-      "exchangeName": "上海证券交易所",
-      "metrics": {
-        "revenue": 1050506000000,
-        "netProfit": 134778000000,
-        "operatingCashFlow": null,
-        "roe": 14,
-        "debtRatio": 89.8119152819,
-        "eps": 7.68,
-        "bookValuePerShare": 55.25,
-        "grossMargin": null
-      },
-      "series": [
-        {
-          "year": "2020",
-          "reportDate": "2020-12-31",
-          "noticeDate": "2021-02-04",
-          "revenue": 1218315000000,
-          "netProfit": 143099000000,
-          "operatingCashFlow": null,
-          "roe": 20,
-          "debtRatio": 89.6314181449,
-          "eps": 8.1,
-          "bookValuePerShare": 41.72,
-          "grossMargin": null
-        },
-        {
-          "year": "2021",
-          "reportDate": "2021-12-31",
-          "noticeDate": "2022-03-18",
-          "revenue": 1180444000000,
-          "netProfit": 101618000000,
-          "operatingCashFlow": null,
-          "roe": 13,
-          "debtRatio": 89.3736912132,
-          "eps": 5.77,
-          "bookValuePerShare": 44.44,
-          "grossMargin": null
-        },
-        {
-          "year": "2022",
-          "reportDate": "2022-12-31",
-          "noticeDate": "2023-03-16",
-          "revenue": 880355000000,
-          "netProfit": 111008000000,
-          "operatingCashFlow": null,
-          "roe": 13.2,
-          "debtRatio": 89.2279521959,
-          "eps": 6.36,
-          "bookValuePerShare": 46.97,
-          "grossMargin": null
-        },
-        {
-          "year": "2023",
-          "reportDate": "2023-12-31",
-          "noticeDate": "2024-03-22",
-          "revenue": 913789000000,
-          "netProfit": 85665000000,
-          "operatingCashFlow": null,
-          "roe": 9.7,
-          "debtRatio": 89.3903154829,
-          "eps": 4.84,
-          "bookValuePerShare": 49.37,
-          "grossMargin": null
-        },
-        {
-          "year": "2024",
-          "reportDate": "2024-12-31",
-          "noticeDate": "2025-03-20",
-          "revenue": 1028925000000,
-          "netProfit": 126607000000,
-          "operatingCashFlow": null,
-          "roe": 13.8,
-          "debtRatio": 89.931089526,
-          "eps": 7.16,
-          "bookValuePerShare": 50.99,
-          "grossMargin": null
-        },
-        {
-          "year": "2025",
-          "reportDate": "2025-12-31",
-          "noticeDate": "2026-03-27",
-          "revenue": 1050506000000,
-          "netProfit": 134778000000,
-          "operatingCashFlow": null,
-          "roe": 14,
-          "debtRatio": 89.8119152819,
-          "eps": 7.68,
-          "bookValuePerShare": 55.25,
-          "grossMargin": null
-        }
-      ],
-      "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-14T22:24:12.389307+08:00",
-        "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
-        "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
-      },
-      "announcements": [
-        {
-          "date": "2026-12-04",
-          "title": "中国平安H股公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-04/601318_20261204_J9NV.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-11-03",
-          "title": "中国平安H股公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-03/601318_20261103_PJ87.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-29",
-          "title": "中国平安2026年第三季度报告",
-          "type": "定期报告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-29/601318_20261029_0BZZ.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-29",
-          "title": "中国平安第十三届董事会第十六次会议决议公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-29/601318_20261029_0WY4.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-29",
-          "title": "中国平安关于修订公司章程的公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-29/601318_20261029_338O.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-29",
-          "title": "中国平安2026年第三季度业绩报告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-29/601318_20261029_DR8I.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-24",
-          "title": "中国平安：平安银行股份有限公司2026年第三季度报告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-24/601318_20261024_3X2A.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-24",
-          "title": "中国平安关于披露平安银行2026年第三季度报告的公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-24/601318_20261024_IXW9.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-21",
-          "title": "中国平安关于召开2026年第三季度业绩说明会的公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-21/601318_20261021_W79K.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "中国平安H股公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/601318_20261016_F1L3.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "中国平安非执行董事辞任公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/601318_20261016_ZZUT.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-01",
-          "title": "中国平安H股公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-01/601318_20261001_S387.pdf",
-          "source": "上海证券交易所"
-        }
-      ],
-      "verification": {
-        "status": "unmatched",
-        "message": "未自动匹配年度报告，请人工复核",
-        "annualReport": null
-      },
-      "financialSource": {
-        "name": "东方财富结构化财务数据",
-        "url": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=ALL&filter=%28SECUCODE%3D%22601318.SH%22%29%28REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22%29&pageNumber=1&pageSize=8&sortTypes=-1&sortColumns=REPORT_DATE",
         "role": "计算辅助；最终以交易所/巨潮公告原文为准"
       }
     },
@@ -1161,15 +954,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-14T22:24:16.100556+08:00",
+        "price": 40.1,
+        "previousClose": 39.7,
+        "changePct": 1.0075566750629594,
+        "marketCap": 224616370214.1,
+        "floatMarketCap": 221067008939.1,
+        "peTtm": 9.75,
+        "pb": 1.49,
+        "turnoverRate": 0.78,
+        "retrievedAt": "2026-12-15T20:46:20.488535+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
       },
       "announcements": [
@@ -1380,7 +1175,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-14T22:24:17.870186+08:00",
+        "retrievedAt": "2026-12-15T20:46:20.429177+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
@@ -1490,110 +1285,6 @@
     }
   ],
   "macro": {
-    "cpi": [
-      {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "NATIONAL_SAME": 0.8,
-        "NATIONAL_SEQUENTIAL": 0.2
-      },
-      {
-        "REPORT_DATE": "2026-01-01 00:00:00",
-        "NATIONAL_SAME": 0.2,
-        "NATIONAL_SEQUENTIAL": 0.2
-      },
-      {
-        "REPORT_DATE": "2026-02-01 00:00:00",
-        "NATIONAL_SAME": 1.3,
-        "NATIONAL_SEQUENTIAL": 1
-      },
-      {
-        "REPORT_DATE": "2026-03-01 00:00:00",
-        "NATIONAL_SAME": 1,
-        "NATIONAL_SEQUENTIAL": -0.7
-      },
-      {
-        "REPORT_DATE": "2026-04-01 00:00:00",
-        "NATIONAL_SAME": 1.2,
-        "NATIONAL_SEQUENTIAL": 0.3
-      },
-      {
-        "REPORT_DATE": "2026-05-01 00:00:00",
-        "NATIONAL_SAME": 1.2,
-        "NATIONAL_SEQUENTIAL": -0.1
-      },
-      {
-        "REPORT_DATE": "2026-06-01 00:00:00",
-        "NATIONAL_SAME": 1,
-        "NATIONAL_SEQUENTIAL": -0.3
-      },
-      {
-        "REPORT_DATE": "2026-07-01 00:00:00",
-        "NATIONAL_SAME": 0.5,
-        "NATIONAL_SEQUENTIAL": -0.1
-      },
-      {
-        "REPORT_DATE": "2026-08-01 00:00:00",
-        "NATIONAL_SAME": 0.8,
-        "NATIONAL_SEQUENTIAL": 0.4
-      },
-      {
-        "REPORT_DATE": "2026-09-01 00:00:00",
-        "NATIONAL_SAME": 0.9,
-        "NATIONAL_SEQUENTIAL": 0.2
-      },
-      {
-        "REPORT_DATE": "2026-10-01 00:00:00",
-        "NATIONAL_SAME": 0.7,
-        "NATIONAL_SEQUENTIAL": 0
-      },
-      {
-        "REPORT_DATE": "2026-11-01 00:00:00",
-        "NATIONAL_SAME": 0.6,
-        "NATIONAL_SEQUENTIAL": -0.2
-      }
-    ],
-    "gdp": [
-      {
-        "REPORT_DATE": "2024-12-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1348066.2,
-        "SUM_SAME": 5
-      },
-      {
-        "REPORT_DATE": "2025-03-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 318466.4,
-        "SUM_SAME": 5.4
-      },
-      {
-        "REPORT_DATE": "2025-06-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 659861.6,
-        "SUM_SAME": 5.3
-      },
-      {
-        "REPORT_DATE": "2025-09-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1013967.9,
-        "SUM_SAME": 5.2
-      },
-      {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1401879.2,
-        "SUM_SAME": 5
-      },
-      {
-        "REPORT_DATE": "2026-03-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 334192.9,
-        "SUM_SAME": 5
-      },
-      {
-        "REPORT_DATE": "2026-06-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 695704,
-        "SUM_SAME": 4.7
-      },
-      {
-        "REPORT_DATE": "2026-09-01 00:00:00",
-        "DOMESTICL_PRODUCT_BASE": 1071071.2,
-        "SUM_SAME": 4.6
-      }
-    ],
     "money": [
       {
         "REPORT_DATE": "2025-12-01 00:00:00",
@@ -1730,6 +1421,110 @@
         "NMAKE_INDEX": 49.7
       }
     ],
+    "cpi": [
+      {
+        "REPORT_DATE": "2025-12-01 00:00:00",
+        "NATIONAL_SAME": 0.8,
+        "NATIONAL_SEQUENTIAL": 0.2
+      },
+      {
+        "REPORT_DATE": "2026-01-01 00:00:00",
+        "NATIONAL_SAME": 0.2,
+        "NATIONAL_SEQUENTIAL": 0.2
+      },
+      {
+        "REPORT_DATE": "2026-02-01 00:00:00",
+        "NATIONAL_SAME": 1.3,
+        "NATIONAL_SEQUENTIAL": 1
+      },
+      {
+        "REPORT_DATE": "2026-03-01 00:00:00",
+        "NATIONAL_SAME": 1,
+        "NATIONAL_SEQUENTIAL": -0.7
+      },
+      {
+        "REPORT_DATE": "2026-04-01 00:00:00",
+        "NATIONAL_SAME": 1.2,
+        "NATIONAL_SEQUENTIAL": 0.3
+      },
+      {
+        "REPORT_DATE": "2026-05-01 00:00:00",
+        "NATIONAL_SAME": 1.2,
+        "NATIONAL_SEQUENTIAL": -0.1
+      },
+      {
+        "REPORT_DATE": "2026-06-01 00:00:00",
+        "NATIONAL_SAME": 1,
+        "NATIONAL_SEQUENTIAL": -0.3
+      },
+      {
+        "REPORT_DATE": "2026-07-01 00:00:00",
+        "NATIONAL_SAME": 0.5,
+        "NATIONAL_SEQUENTIAL": -0.1
+      },
+      {
+        "REPORT_DATE": "2026-08-01 00:00:00",
+        "NATIONAL_SAME": 0.8,
+        "NATIONAL_SEQUENTIAL": 0.4
+      },
+      {
+        "REPORT_DATE": "2026-09-01 00:00:00",
+        "NATIONAL_SAME": 0.9,
+        "NATIONAL_SEQUENTIAL": 0.2
+      },
+      {
+        "REPORT_DATE": "2026-10-01 00:00:00",
+        "NATIONAL_SAME": 0.7,
+        "NATIONAL_SEQUENTIAL": 0
+      },
+      {
+        "REPORT_DATE": "2026-11-01 00:00:00",
+        "NATIONAL_SAME": 0.6,
+        "NATIONAL_SEQUENTIAL": -0.2
+      }
+    ],
+    "gdp": [
+      {
+        "REPORT_DATE": "2024-12-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1348066.2,
+        "SUM_SAME": 5
+      },
+      {
+        "REPORT_DATE": "2025-03-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 318466.4,
+        "SUM_SAME": 5.4
+      },
+      {
+        "REPORT_DATE": "2025-06-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 659861.6,
+        "SUM_SAME": 5.3
+      },
+      {
+        "REPORT_DATE": "2025-09-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1013967.9,
+        "SUM_SAME": 5.2
+      },
+      {
+        "REPORT_DATE": "2025-12-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1401879.2,
+        "SUM_SAME": 5
+      },
+      {
+        "REPORT_DATE": "2026-03-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 334192.9,
+        "SUM_SAME": 5
+      },
+      {
+        "REPORT_DATE": "2026-06-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 695704,
+        "SUM_SAME": 4.7
+      },
+      {
+        "REPORT_DATE": "2026-09-01 00:00:00",
+        "DOMESTICL_PRODUCT_BASE": 1071071.2,
+        "SUM_SAME": 4.6
+      }
+    ],
     "sources": [
       {
         "name": "国家统计局",
@@ -1748,5 +1543,11 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    {
+      "code": "601318",
+      "name": "中国平安",
+      "error": "Command '['curl', '--http1.1', '--fail', '--silent', '--show-error', '--location', '--connect-timeout', '6', '--max-time', '15', '--user-agent', 'Mozilla/5.0 (compatible; ValueLedger/2.0; +https://github.com/LuoJake/value-ledger)', '--header', 'Referer: https://www.sse.com.cn/', 'https://query.sse.com.cn/security/stock/queryCompanyBulletin.do?isPagination=true&productId=601318&keyWord=&securityType=0101%2C120100%2C020100%2C020200%2C120200&pageHelp.pageSize=50&pageHelp.pageCount=50&pageHelp.pageNo=1&pageHelp.beginPage=1&pageHelp.cacheSize=1&pageHelp.endPage=1']' returned non-zero exit status 35."
+    }
+  ]
 }
