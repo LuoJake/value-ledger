@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:52:09.050368+08:00",
+  "generatedAt": "2026-12-29T03:11:17.108356+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,15 +102,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-28T14:51:57.376894+08:00",
+        "price": 1528.0,
+        "previousClose": 1531.49,
+        "changePct": -0.22788265022951615,
+        "marketCap": 1910124686328.0,
+        "floatMarketCap": 1910124686328.0,
+        "peTtm": 22.22,
+        "pb": 7.99,
+        "turnoverRate": 0.22,
+        "retrievedAt": "2026-12-29T03:11:09.487059+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
       },
       "announcements": [
@@ -315,15 +317,15 @@
         }
       ],
       "quote": {
-        "price": 75.01,
+        "price": 74.97,
         "previousClose": 75.68,
-        "changePct": -0.8853065539112026,
-        "marketCap": 291159416455.05005,
-        "floatMarketCap": 291152319458.91003,
-        "peTtm": 22.49,
+        "changePct": -0.9381606765327843,
+        "marketCap": 291004152134.85,
+        "floatMarketCap": 290997058923.27,
+        "peTtm": 22.48,
         "pb": 2.46,
-        "turnoverRate": 0.44,
-        "retrievedAt": "2026-12-28T14:51:52.721951+08:00",
+        "turnoverRate": 0.46,
+        "retrievedAt": "2026-12-29T03:11:10.466894+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
@@ -536,7 +538,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-28T14:51:57.365935+08:00",
+        "retrievedAt": "2026-12-29T03:11:10.925803+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
@@ -749,12 +751,19 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-28T14:51:56.215525+08:00",
+        "retrievedAt": "2026-12-29T03:11:12.905869+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
       },
       "announcements": [
+        {
+          "date": "2026-12-29",
+          "title": "招商银行股份有限公司2026年半年度A股分红派息实施公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-29/600036_20261229_OZN3.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-12-18",
           "title": "招商银行股份有限公司关于聘任董事会秘书的公告",
@@ -830,13 +839,6 @@
           "title": "招商银行股份有限公司董事会决议公告",
           "type": "临时公告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600036_20261031_J6HT.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-31",
-          "title": "招商银行股份有限公司日常关联交易公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600036_20261031_S11U.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -956,7 +958,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-28T14:52:00.314057+08:00",
+        "retrievedAt": "2026-12-29T03:11:13.518378+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
@@ -1163,7 +1165,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-28T14:52:08.128011+08:00",
+        "retrievedAt": "2026-12-29T03:11:14.631201+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
@@ -1370,17 +1372,15 @@
         }
       ],
       "quote": {
-        "price": 208.9,
-        "previousClose": 206.4,
-        "changePct": 1.2112403100775104,
-        "marketCap": 966632459405.4,
-        "floatMarketCap": 890042908638.7001,
-        "peTtm": 11.23,
-        "pb": 2.5,
-        "turnoverRate": 0.78,
-        "retrievedAt": "2026-12-28T14:52:04.644268+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-29T03:11:16.262850+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
       },
       "announcements": [
@@ -1488,80 +1488,6 @@
     }
   ],
   "macro": {
-    "money": [
-      {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.5,
-        "CURRENCY_SAME": 3.8,
-        "FREE_CASH_SAME": 10.2
-      },
-      {
-        "REPORT_DATE": "2026-01-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 9,
-        "CURRENCY_SAME": 4.9,
-        "FREE_CASH_SAME": 2.7
-      },
-      {
-        "REPORT_DATE": "2026-02-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 9,
-        "CURRENCY_SAME": 5.9,
-        "FREE_CASH_SAME": 14.1
-      },
-      {
-        "REPORT_DATE": "2026-03-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.5,
-        "CURRENCY_SAME": 5.1,
-        "FREE_CASH_SAME": 12.5
-      },
-      {
-        "REPORT_DATE": "2026-04-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.6,
-        "CURRENCY_SAME": 5,
-        "FREE_CASH_SAME": 12.2
-      },
-      {
-        "REPORT_DATE": "2026-05-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8.6,
-        "CURRENCY_SAME": 5.5,
-        "FREE_CASH_SAME": 11.9
-      },
-      {
-        "REPORT_DATE": "2026-06-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 8,
-        "CURRENCY_SAME": 4,
-        "FREE_CASH_SAME": 11.8
-      },
-      {
-        "REPORT_DATE": "2026-07-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.7,
-        "CURRENCY_SAME": 4,
-        "FREE_CASH_SAME": 11.6
-      },
-      {
-        "REPORT_DATE": "2026-08-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.5,
-        "CURRENCY_SAME": 4.1,
-        "FREE_CASH_SAME": 11.2
-      },
-      {
-        "REPORT_DATE": "2026-09-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.2,
-        "CURRENCY_SAME": 3.2,
-        "FREE_CASH_SAME": 10.6
-      },
-      {
-        "REPORT_DATE": "2026-10-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.1,
-        "CURRENCY_SAME": 4.4,
-        "FREE_CASH_SAME": 10.7
-      },
-      {
-        "REPORT_DATE": "2026-11-01 00:00:00",
-        "BASIC_CURRENCY_SAME": 7.1,
-        "CURRENCY_SAME": 4.2,
-        "FREE_CASH_SAME": 10.1
-      }
-    ],
     "pmi": [
       {
         "REPORT_DATE": "2025-12-01 00:00:00",
@@ -1664,6 +1590,80 @@
         "REPORT_DATE": "2026-09-01 00:00:00",
         "DOMESTICL_PRODUCT_BASE": 1071071.2,
         "SUM_SAME": 4.6
+      }
+    ],
+    "money": [
+      {
+        "REPORT_DATE": "2025-12-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.5,
+        "CURRENCY_SAME": 3.8,
+        "FREE_CASH_SAME": 10.2
+      },
+      {
+        "REPORT_DATE": "2026-01-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 9,
+        "CURRENCY_SAME": 4.9,
+        "FREE_CASH_SAME": 2.7
+      },
+      {
+        "REPORT_DATE": "2026-02-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 9,
+        "CURRENCY_SAME": 5.9,
+        "FREE_CASH_SAME": 14.1
+      },
+      {
+        "REPORT_DATE": "2026-03-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.5,
+        "CURRENCY_SAME": 5.1,
+        "FREE_CASH_SAME": 12.5
+      },
+      {
+        "REPORT_DATE": "2026-04-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.6,
+        "CURRENCY_SAME": 5,
+        "FREE_CASH_SAME": 12.2
+      },
+      {
+        "REPORT_DATE": "2026-05-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8.6,
+        "CURRENCY_SAME": 5.5,
+        "FREE_CASH_SAME": 11.9
+      },
+      {
+        "REPORT_DATE": "2026-06-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 8,
+        "CURRENCY_SAME": 4,
+        "FREE_CASH_SAME": 11.8
+      },
+      {
+        "REPORT_DATE": "2026-07-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.7,
+        "CURRENCY_SAME": 4,
+        "FREE_CASH_SAME": 11.6
+      },
+      {
+        "REPORT_DATE": "2026-08-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.5,
+        "CURRENCY_SAME": 4.1,
+        "FREE_CASH_SAME": 11.2
+      },
+      {
+        "REPORT_DATE": "2026-09-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.2,
+        "CURRENCY_SAME": 3.2,
+        "FREE_CASH_SAME": 10.6
+      },
+      {
+        "REPORT_DATE": "2026-10-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.1,
+        "CURRENCY_SAME": 4.4,
+        "FREE_CASH_SAME": 10.7
+      },
+      {
+        "REPORT_DATE": "2026-11-01 00:00:00",
+        "BASIC_CURRENCY_SAME": 7.1,
+        "CURRENCY_SAME": 4.2,
+        "FREE_CASH_SAME": 10.1
       }
     ],
     "cpi": [
