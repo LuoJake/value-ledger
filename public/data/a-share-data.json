@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:45:34.901075+08:00",
+  "generatedAt": "2026-12-30T19:58:20.271867+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,17 +102,15 @@
         }
       ],
       "quote": {
-        "price": 1551.52,
-        "previousClose": 1532.0,
-        "changePct": 1.2741514360313344,
-        "marketCap": 1939526605583.52,
-        "floatMarketCap": 1939526605583.52,
-        "peTtm": 22.56,
-        "pb": 8.11,
-        "turnoverRate": 0.11,
-        "retrievedAt": "2026-12-30T10:45:26.689017+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:13.296984+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
       },
       "announcements": [
@@ -317,17 +315,15 @@
         }
       ],
       "quote": {
-        "price": 76.63,
-        "previousClose": 75.52,
-        "changePct": 1.4698093220338881,
-        "marketCap": 297447621423.14996,
-        "floatMarketCap": 297440371152.32996,
-        "peTtm": 22.97,
-        "pb": 2.51,
-        "turnoverRate": 0.26,
-        "retrievedAt": "2026-12-30T10:45:25.011836+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:13.074906+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
       },
       "announcements": [
@@ -532,17 +528,15 @@
         }
       ],
       "quote": {
-        "price": 95.11,
-        "previousClose": 95.16,
-        "changePct": -0.05254308532997021,
-        "marketCap": 711624320019.1,
-        "floatMarketCap": 640932085892.16,
-        "peTtm": 12.89,
-        "pb": 3.25,
-        "turnoverRate": 0.15,
-        "retrievedAt": "2026-12-30T10:45:24.855139+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:13.202425+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
       },
       "announcements": [
@@ -747,17 +741,15 @@
         }
       ],
       "quote": {
-        "price": 45.16,
-        "previousClose": 44.75,
-        "changePct": 0.916201117318427,
-        "marketCap": 1138928227341.16,
-        "floatMarketCap": 931603130413.6399,
-        "peTtm": 7.33,
-        "pb": 0.99,
-        "turnoverRate": 0.18,
-        "retrievedAt": "2026-12-30T10:45:29.008879+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:19.096717+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
       },
       "announcements": [
@@ -956,17 +948,15 @@
         }
       ],
       "quote": {
-        "price": 56.11,
-        "previousClose": 55.33,
-        "changePct": 1.4097234773179146,
-        "marketCap": 1016019792339.45,
-        "floatMarketCap": 598136251807.13,
-        "peTtm": 7.88,
-        "pb": 0.97,
-        "turnoverRate": 0.25,
-        "retrievedAt": "2026-12-30T10:45:30.509059+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:17.753833+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
       },
       "announcements": [
@@ -1165,17 +1155,15 @@
         }
       ],
       "quote": {
-        "price": 39.71,
-        "previousClose": 39.7,
-        "changePct": 0.025188916876572875,
-        "marketCap": 222431821975.11002,
-        "floatMarketCap": 218916980672.61002,
-        "peTtm": 9.66,
-        "pb": 1.48,
-        "turnoverRate": 0.33,
-        "retrievedAt": "2026-12-30T10:45:30.970301+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:15.955064+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
       },
       "announcements": [
@@ -1380,17 +1368,15 @@
         }
       ],
       "quote": {
-        "price": 213.76,
-        "previousClose": 206.71,
-        "changePct": 3.4105752019737645,
-        "marketCap": 989120892879.36,
-        "floatMarketCap": 910749507662.08,
-        "peTtm": 11.5,
-        "pb": 2.56,
-        "turnoverRate": 0.79,
-        "retrievedAt": "2026-12-30T10:45:34.023976+08:00",
+        "price": null,
+        "previousClose": null,
+        "changePct": null,
+        "marketCap": null,
+        "peTtm": null,
+        "pb": null,
+        "retrievedAt": "2026-12-30T19:58:18.803540+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "延迟快照，禁止用于交易下单",
+        "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
       },
       "announcements": [
@@ -1560,6 +1546,68 @@
         "NMAKE_INDEX": 49.7
       }
     ],
+    "cpi": [
+      {
+        "REPORT_DATE": "2025-12-01 00:00:00",
+        "NATIONAL_SAME": 0.8,
+        "NATIONAL_SEQUENTIAL": 0.2
+      },
+      {
+        "REPORT_DATE": "2026-01-01 00:00:00",
+        "NATIONAL_SAME": 0.2,
+        "NATIONAL_SEQUENTIAL": 0.2
+      },
+      {
+        "REPORT_DATE": "2026-02-01 00:00:00",
+        "NATIONAL_SAME": 1.3,
+        "NATIONAL_SEQUENTIAL": 1
+      },
+      {
+        "REPORT_DATE": "2026-03-01 00:00:00",
+        "NATIONAL_SAME": 1,
+        "NATIONAL_SEQUENTIAL": -0.7
+      },
+      {
+        "REPORT_DATE": "2026-04-01 00:00:00",
+        "NATIONAL_SAME": 1.2,
+        "NATIONAL_SEQUENTIAL": 0.3
+      },
+      {
+        "REPORT_DATE": "2026-05-01 00:00:00",
+        "NATIONAL_SAME": 1.2,
+        "NATIONAL_SEQUENTIAL": -0.1
+      },
+      {
+        "REPORT_DATE": "2026-06-01 00:00:00",
+        "NATIONAL_SAME": 1,
+        "NATIONAL_SEQUENTIAL": -0.3
+      },
+      {
+        "REPORT_DATE": "2026-07-01 00:00:00",
+        "NATIONAL_SAME": 0.5,
+        "NATIONAL_SEQUENTIAL": -0.1
+      },
+      {
+        "REPORT_DATE": "2026-08-01 00:00:00",
+        "NATIONAL_SAME": 0.8,
+        "NATIONAL_SEQUENTIAL": 0.4
+      },
+      {
+        "REPORT_DATE": "2026-09-01 00:00:00",
+        "NATIONAL_SAME": 0.9,
+        "NATIONAL_SEQUENTIAL": 0.2
+      },
+      {
+        "REPORT_DATE": "2026-10-01 00:00:00",
+        "NATIONAL_SAME": 0.7,
+        "NATIONAL_SEQUENTIAL": 0
+      },
+      {
+        "REPORT_DATE": "2026-11-01 00:00:00",
+        "NATIONAL_SAME": 0.6,
+        "NATIONAL_SEQUENTIAL": -0.2
+      }
+    ],
     "money": [
       {
         "REPORT_DATE": "2025-12-01 00:00:00",
@@ -1674,68 +1722,6 @@
         "REPORT_DATE": "2026-09-01 00:00:00",
         "DOMESTICL_PRODUCT_BASE": 1071071.2,
         "SUM_SAME": 4.6
-      }
-    ],
-    "cpi": [
-      {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "NATIONAL_SAME": 0.8,
-        "NATIONAL_SEQUENTIAL": 0.2
-      },
-      {
-        "REPORT_DATE": "2026-01-01 00:00:00",
-        "NATIONAL_SAME": 0.2,
-        "NATIONAL_SEQUENTIAL": 0.2
-      },
-      {
-        "REPORT_DATE": "2026-02-01 00:00:00",
-        "NATIONAL_SAME": 1.3,
-        "NATIONAL_SEQUENTIAL": 1
-      },
-      {
-        "REPORT_DATE": "2026-03-01 00:00:00",
-        "NATIONAL_SAME": 1,
-        "NATIONAL_SEQUENTIAL": -0.7
-      },
-      {
-        "REPORT_DATE": "2026-04-01 00:00:00",
-        "NATIONAL_SAME": 1.2,
-        "NATIONAL_SEQUENTIAL": 0.3
-      },
-      {
-        "REPORT_DATE": "2026-05-01 00:00:00",
-        "NATIONAL_SAME": 1.2,
-        "NATIONAL_SEQUENTIAL": -0.1
-      },
-      {
-        "REPORT_DATE": "2026-06-01 00:00:00",
-        "NATIONAL_SAME": 1,
-        "NATIONAL_SEQUENTIAL": -0.3
-      },
-      {
-        "REPORT_DATE": "2026-07-01 00:00:00",
-        "NATIONAL_SAME": 0.5,
-        "NATIONAL_SEQUENTIAL": -0.1
-      },
-      {
-        "REPORT_DATE": "2026-08-01 00:00:00",
-        "NATIONAL_SAME": 0.8,
-        "NATIONAL_SEQUENTIAL": 0.4
-      },
-      {
-        "REPORT_DATE": "2026-09-01 00:00:00",
-        "NATIONAL_SAME": 0.9,
-        "NATIONAL_SEQUENTIAL": 0.2
-      },
-      {
-        "REPORT_DATE": "2026-10-01 00:00:00",
-        "NATIONAL_SAME": 0.7,
-        "NATIONAL_SEQUENTIAL": 0
-      },
-      {
-        "REPORT_DATE": "2026-11-01 00:00:00",
-        "NATIONAL_SAME": 0.6,
-        "NATIONAL_SEQUENTIAL": -0.2
       }
     ],
     "sources": [
