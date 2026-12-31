@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:06:20.552140+08:00",
+  "generatedAt": "2026-12-31T17:33:06.667892+08:00",
   "market": "中国 A 股",
   "sourcePolicy": "财务指标使用结构化辅助源计算，逐家公司链接交易所或巨潮官方公告复核；行情为延迟快照。",
   "companies": [
@@ -102,20 +102,34 @@
         }
       ],
       "quote": {
-        "price": 0.0,
+        "price": 1568.0,
         "previousClose": 1568.0,
-        "changePct": -100.0,
+        "changePct": 0.0,
         "marketCap": 1960127950368.0,
         "floatMarketCap": 1960127950368.0,
         "peTtm": 22.8,
         "pb": 8.19,
-        "turnoverRate": 0.0,
-        "retrievedAt": "2026-12-31T09:06:12.586654+08:00",
+        "turnoverRate": 0.23,
+        "retrievedAt": "2026-12-31T17:32:59.034940+08:00",
         "provider": "东方财富行情接口",
         "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sh600519.html"
       },
       "announcements": [
+        {
+          "date": "2027-01-01",
+          "title": "贵州茅台2027年度日常关联交易公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/600519_20270101_0I98.pdf",
+          "source": "上海证券交易所"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "贵州茅台第五届董事会2026年度第十一次会议决议公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/600519_20270101_JPW9.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-12-12",
           "title": "贵州茅台2026年中期权益分派实施公告",
@@ -184,20 +198,6 @@
           "title": "贵州茅台2026年半年度报告摘要",
           "type": "定期报告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-15/600519_20260815_0KUS.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-08-15",
-          "title": "贵州茅台关于会计政策变更的公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-15/600519_20260815_6KZK.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-08-15",
-          "title": "贵州茅台关于召开2026年半年度业绩说明会的公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-08-15/600519_20260815_KOW3.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -317,15 +317,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-31T09:06:15.554650+08:00",
+        "price": 77.31,
+        "previousClose": 76.78,
+        "changePct": 0.6902839281062834,
+        "marketCap": 300087114866.55,
+        "floatMarketCap": 300079800258.21,
+        "peTtm": 23.18,
+        "pb": 2.53,
+        "turnoverRate": 0.5,
+        "retrievedAt": "2026-12-31T17:32:58.943417+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000858.html"
       },
       "announcements": [
@@ -530,15 +532,17 @@
         }
       ],
       "quote": {
-        "price": null,
-        "previousClose": null,
-        "changePct": null,
-        "marketCap": null,
-        "peTtm": null,
-        "pb": null,
-        "retrievedAt": "2026-12-31T09:06:15.139652+08:00",
+        "price": 94.12,
+        "previousClose": 95.21,
+        "changePct": -1.1448377271294885,
+        "marketCap": 704217022397.2001,
+        "floatMarketCap": 634260623742.72,
+        "peTtm": 12.76,
+        "pb": 3.21,
+        "turnoverRate": 0.52,
+        "retrievedAt": "2026-12-31T17:32:59.430318+08:00",
         "provider": "东方财富行情接口",
-        "freshness": "行情接口暂不可用",
+        "freshness": "延迟快照，禁止用于交易下单",
         "sourceUrl": "https://quote.eastmoney.com/sz000333.html"
       },
       "announcements": [
@@ -749,12 +753,19 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-31T09:06:16.643004+08:00",
+        "retrievedAt": "2026-12-31T17:33:03.152554+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh600036.html"
       },
       "announcements": [
+        {
+          "date": "2027-01-01",
+          "title": "2026-12-31[053]招商银行股份有限公司董事会决议公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/600036_20270101_FBR9.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-12-29",
           "title": "招商银行股份有限公司2026年半年度A股分红派息实施公告",
@@ -830,13 +841,6 @@
           "title": "招商银行股份有限公司2026年第三季度报告",
           "type": "定期报告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600036_20261031_5IA8.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-31",
-          "title": "招商银行股份有限公司董事会决议公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600036_20261031_J6HT.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -956,12 +960,19 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-31T09:06:19.472481+08:00",
+        "retrievedAt": "2026-12-31T17:33:02.503511+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sh601318.html"
       },
       "announcements": [
+        {
+          "date": "2027-01-01",
+          "title": "中国平安H股公告",
+          "type": "临时公告",
+          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2027-01-01/601318_20270101_0Y6Q.pdf",
+          "source": "上海证券交易所"
+        },
         {
           "date": "2026-12-25",
           "title": "中国平安H股公告",
@@ -1037,13 +1048,6 @@
           "title": "中国平安关于召开2026年第三季度业绩说明会的公告",
           "type": "临时公告",
           "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-21/601318_20261021_W79K.pdf",
-          "source": "上海证券交易所"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "中国平安H股公告",
-          "type": "临时公告",
-          "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-16/601318_20261016_F1L3.pdf",
           "source": "上海证券交易所"
         }
       ],
@@ -1163,7 +1167,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-31T09:06:18.287288+08:00",
+        "retrievedAt": "2026-12-31T17:33:03.124636+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz000651.html"
@@ -1376,7 +1380,7 @@
         "marketCap": null,
         "peTtm": null,
         "pb": null,
-        "retrievedAt": "2026-12-31T09:06:19.788961+08:00",
+        "retrievedAt": "2026-12-31T17:33:05.622918+08:00",
         "provider": "东方财富行情接口",
         "freshness": "行情接口暂不可用",
         "sourceUrl": "https://quote.eastmoney.com/sz300750.html"
@@ -1666,11 +1670,6 @@
     ],
     "pmi": [
       {
-        "REPORT_DATE": "2025-12-01 00:00:00",
-        "MAKE_INDEX": 50.1,
-        "NMAKE_INDEX": 50.2
-      },
-      {
         "REPORT_DATE": "2026-01-01 00:00:00",
         "MAKE_INDEX": 49.3,
         "NMAKE_INDEX": 49.4
@@ -1724,6 +1723,11 @@
         "REPORT_DATE": "2026-11-01 00:00:00",
         "MAKE_INDEX": 49.4,
         "NMAKE_INDEX": 49.7
+      },
+      {
+        "REPORT_DATE": "2026-12-01 00:00:00",
+        "MAKE_INDEX": 49.5,
+        "NMAKE_INDEX": 50
       }
     ],
     "sources": [
